@@ -163,7 +163,7 @@ main,
   align-items: center;
   gap: 8px;
   font:
-    800 25px 'Manrope',
+    800 1.6875rem 'Manrope',
     sans-serif;
   letter-spacing: -1px;
 }
@@ -181,7 +181,7 @@ main,
 .nav-links {
   display: flex;
   gap: 32px;
-  font-size: 13px;
+  font-size: 1rem;
   font-weight: 600;
 }
 .nav-links a {
@@ -198,7 +198,7 @@ main,
   color: var(--solid-ink);
   border-radius: 9px;
   padding: 9px 18px;
-  font-size: 12px;
+  font-size: 0.9375rem;
   font-weight: 600;
 }
 .cv-button span {
@@ -217,7 +217,7 @@ main,
   align-items: center;
   flex-shrink: 0;
   gap: 2px;
-  font-size: 11px;
+  font-size: 0.875rem;
 }
 .language-switcher button {
   background: transparent;
@@ -269,7 +269,7 @@ main,
   position: relative;
 }
 .hero h1 {
-  font-size: clamp(40px, 4.3vw, 58px);
+  font-size: clamp(2.6875rem, 4.65vw, 3.9375rem);
   line-height: 1.13;
   font-weight: 800;
   letter-spacing: -2.6px;
@@ -282,7 +282,7 @@ main,
 }
 .hero-role {
   margin-top: 21px;
-  font-size: 14px;
+  font-size: 1.0625rem;
   font-weight: 650;
 }
 .hero-role span {
@@ -292,7 +292,7 @@ main,
 .hero-description {
   max-width: 480px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 1.0625rem;
   line-height: 1.85;
   margin-top: 13px;
 }
@@ -309,7 +309,7 @@ main,
   gap: 25px;
   padding: 12px 19px;
   border-radius: 9px;
-  font-size: 12px;
+  font-size: 0.9375rem;
   font-weight: 650;
   transition:
     transform 0.2s,
@@ -333,7 +333,7 @@ main,
   display: flex;
   align-items: center;
   gap: 13px;
-  font-size: 9px;
+  font-size: 0.75rem;
   color: var(--subtle);
   letter-spacing: 1.4px;
   margin-top: 30px;
@@ -396,7 +396,7 @@ main,
   gap: 20px;
 }
 .eyebrow {
-  font-size: 9px;
+  font-size: 0.75rem;
   letter-spacing: 1.7px;
   color: var(--eyebrow);
   font-weight: 650;
@@ -404,7 +404,7 @@ main,
   margin-bottom: 9px;
 }
 .section-heading h2 {
-  font-size: 30px;
+  font-size: 2rem;
   letter-spacing: -1.15px;
   line-height: 1.3;
 }
@@ -412,7 +412,7 @@ main,
   color: #ed8265;
 }
 .section-heading > p {
-  font-size: 11px;
+  font-size: 0.875rem;
   line-height: 1.7;
   color: var(--muted);
 }
@@ -461,18 +461,18 @@ main,
   flex: 1;
 }
 .project-label {
-  font-size: 8px;
+  font-size: 0.6875rem;
   color: var(--project-label);
   letter-spacing: 0.3px;
 }
 .project-card h3 {
-  font-size: 12px;
+  font-size: 0.9375rem;
   font-weight: 800;
   letter-spacing: -0.35px;
   margin: 4px 0 8px;
 }
 .project-card p {
-  font-size: 10px;
+  font-size: 0.8125rem;
   line-height: 1.75;
   color: var(--muted);
 }
@@ -483,7 +483,7 @@ main,
   margin: 14px 0;
 }
 .project-tags span {
-  font-size: 8px;
+  font-size: 0.6875rem;
   border-radius: 4px;
   background: var(--tag);
   color: var(--tag-ink);
@@ -502,11 +502,11 @@ main,
   padding: 0;
   background: transparent;
   color: var(--action-ink);
-  font-size: 9px;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 .project-actions a {
-  font-size: 8px;
+  font-size: 0.6875rem;
   color: var(--tag-ink);
 }
 .project-visual {
@@ -559,7 +559,7 @@ main,
 .visual-caption {
   position: absolute;
   bottom: 15px;
-  font: 7px monospace;
+  font: 0.625rem monospace;
   letter-spacing: 2px;
   color: #c6b7db;
 }
@@ -623,7 +623,7 @@ main,
 .scan-label {
   position: absolute;
   bottom: 14px;
-  font: 6px monospace;
+  font: 0.5625rem monospace;
   letter-spacing: 1.5px;
   color: #563e39;
 }
@@ -750,7 +750,7 @@ main,
   border-radius: 10px;
   display: grid;
   place-items: center;
-  font-size: 28px;
+  font-size: 1.875rem;
   box-shadow: 0 3px 10px #776c6c33;
 }
 .visual-accessibility {
@@ -782,7 +782,7 @@ main,
   margin-bottom: 8px;
 }
 .audit-sheet > div {
-  font-size: 10px;
+  font-size: 0.8125rem;
   color: #4ba990;
   display: flex;
   gap: 6px;
@@ -806,7 +806,7 @@ main,
   border-radius: 50%;
   width: 48px;
   height: 48px;
-  font-size: 27px;
+  font-size: 1.8125rem;
 }
 .about {
   background: var(--about);
@@ -841,28 +841,28 @@ main,
   bottom: 16px;
   left: 15px;
   color: #fff;
-  font-size: 10px;
+  font-size: 0.8125rem;
   z-index: 1;
 }
 .about-photo small {
-  font-size: 8px;
+  font-size: 0.6875rem;
   opacity: 0.8;
 }
 .about h2 {
-  font-size: 24px;
+  font-size: 1.625rem;
   line-height: 1.3;
   letter-spacing: -0.9px;
   margin-bottom: 15px;
 }
 .about-copy > p {
-  font-size: 11px;
+  font-size: 1rem;
   color: var(--muted);
   margin-bottom: 12px;
   line-height: 1.85;
 }
 .text-link {
   color: var(--link);
-  font-size: 11px;
+  font-size: 0.875rem;
   font-weight: 650;
 }
 .about-values {
@@ -878,26 +878,28 @@ main,
 }
 .about-values > div > span {
   color: #d48760;
-  font-size: 22px;
+  font-size: 1.5rem;
   display: block;
   margin-bottom: 2px;
 }
 .about-values h3 {
-  font-size: 10px;
+  font-size: 0.8125rem;
   margin-bottom: 4px;
 }
 .about-values p {
-  font-size: 10px;
+  font-size: 0.8125rem;
   color: var(--muted);
   line-height: 1.7;
 }
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(10, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 8px;
   align-items: start;
 }
 .skill-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
   border: 1px solid var(--line);
   border-radius: 9px;
   background: var(--surface);
@@ -917,17 +919,18 @@ main,
 }
 .skill-mark {
   font-family: 'Manrope', sans-serif;
-  font-size: 28px;
+  font-size: 1.875rem;
   font-weight: 800;
   height: 44px;
   line-height: 1.3;
   letter-spacing: -1.5px;
 }
 .skill-card strong {
-  font-size: 9px;
+  font-size: 0.75rem;
 }
 .skill-card small {
-  font-size: 8px;
+  text-align: center;
+  font-size: 0.6875rem;
   color: var(--muted);
   margin-top: 3px;
 }
@@ -935,7 +938,7 @@ main,
   position: absolute;
   top: 3px;
   right: 6px;
-  font-size: 10px;
+  font-size: 0.8125rem;
   color: var(--expand);
 }
 .skill-card[open] {
@@ -947,7 +950,7 @@ main,
 }
 .skill-card p {
   padding: 0 10px 12px;
-  font-size: 10px;
+  font-size: 0.8125rem;
   line-height: 1.7;
   color: var(--muted);
 }
@@ -963,14 +966,14 @@ main,
   margin-bottom: 35px;
 }
 .contact h2 {
-  font-size: 32px;
+  font-size: 2.1875rem;
   line-height: 1.2;
   letter-spacing: -1.2px;
   margin-bottom: 14px;
 }
 .contact p {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 0.9375rem;
   line-height: 1.9;
 }
 .contact-links {
@@ -993,18 +996,18 @@ main,
   height: 44px;
   display: grid;
   place-items: center;
-  font-size: 21px;
+  font-size: 1.4375rem;
   color: var(--contact-icon-ink);
 }
 .contact-links small {
-  font-size: 8px;
+  font-size: 0.6875rem;
   letter-spacing: 1.3px;
   color: var(--contact-label);
   display: block;
   margin-bottom: 3px;
 }
 .contact-links strong {
-  font-size: 12px;
+  font-size: 0.9375rem;
   font-weight: 500;
 }
 .contact-links > a > span:last-child {
@@ -1017,11 +1020,11 @@ main,
   justify-content: space-between;
   align-items: center;
   padding-block: 0 32px;
-  font-size: 9px;
+  font-size: 0.75rem;
   color: var(--footer);
 }
 .footer .logo {
-  font-size: 18px;
+  font-size: 1.1875rem;
   color: var(--ink);
 }
 .footer .logo-dot {
@@ -1058,34 +1061,34 @@ main,
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  font-size: 16px;
+  font-size: 1.0625rem;
 }
 .dialog-content {
   padding: 16px 30px 32px;
 }
 .dialog-content h2 {
-  font-size: 29px;
+  font-size: 1.9375rem;
   line-height: 1.2;
   letter-spacing: -1px;
 }
 .dialog-content h3 {
-  font-size: 14px;
+  font-size: 1.0625rem;
   margin: 22px 0 6px;
 }
 .dialog-content p {
-  font-size: 13px;
+  font-size: 1rem;
   color: var(--muted);
   line-height: 1.85;
 }
 .dialog-content .project-tags span {
-  font-size: 10px;
+  font-size: 0.8125rem;
 }
 .dialog-content .btn-primary {
   margin-top: 25px;
 }
 @media (min-width: 1440px) {
   .hero h1 {
-    font-size: 59px;
+    font-size: 4rem;
   }
 }
 @media (max-width: 1100px) {
@@ -1098,7 +1101,7 @@ main,
     gap: 35px;
   }
   .hero h1 {
-    font-size: 48px;
+    font-size: 3.25rem;
   }
   .portrait-frame {
     max-width: 300px;
@@ -1111,20 +1114,20 @@ main,
     height: 165px;
   }
   .project-card h3 {
-    font-size: 15px;
+    font-size: 1.125rem;
   }
   .project-card p {
-    font-size: 12px;
+    font-size: 0.9375rem;
   }
   .project-label {
-    font-size: 9px;
+    font-size: 0.75rem;
   }
   .project-tags span {
-    font-size: 9px;
+    font-size: 0.75rem;
   }
   .project-actions button,
   .project-actions a {
-    font-size: 10px;
+    font-size: 0.8125rem;
   }
   .about {
     grid-template-columns: 0.8fr 1.5fr;
@@ -1142,16 +1145,16 @@ main,
     flex: 1;
   }
   .about-copy > p {
-    font-size: 12px;
+    font-size: 1rem;
   }
   .skills-grid {
     grid-template-columns: repeat(5, 1fr);
   }
   .skill-card strong {
-    font-size: 11px;
+    font-size: 0.875rem;
   }
   .skill-card small {
-    font-size: 9px;
+    font-size: 0.75rem;
   }
   .footer {
     gap: 15px;
@@ -1179,7 +1182,7 @@ main,
     gap: 8px;
   }
   .logo {
-    font-size: 22px;
+    font-size: 1.5rem;
   }
   .nav-links {
     display: none;
@@ -1203,11 +1206,11 @@ main,
     display: block;
     background: transparent;
     margin-left: auto;
-    font-size: 12px;
+    font-size: 0.9375rem;
     padding: 8px;
   }
   .language-switcher {
-    font-size: 10px;
+    font-size: 0.8125rem;
     gap: 0;
   }
   .language-switcher button {
@@ -1215,7 +1218,7 @@ main,
   }
   .cv-button {
     padding: 8px 12px;
-    font-size: 10px;
+    font-size: 0.8125rem;
   }
   .cv-button span {
     margin-left: 6px;
@@ -1226,11 +1229,11 @@ main,
     gap: 40px;
   }
   .hero h1 {
-    font-size: clamp(39px, 8vw, 58px);
+    font-size: clamp(2.625rem, 8.6vw, 3.9375rem);
     letter-spacing: -2px;
   }
   .hero-description {
-    font-size: 14px;
+    font-size: 1.0625rem;
     max-width: 540px;
   }
   .hero-visual {
@@ -1255,10 +1258,10 @@ main,
     margin-bottom: 48px;
   }
   .section-heading h2 {
-    font-size: 27px;
+    font-size: 1.8125rem;
   }
   .section-heading > p {
-    font-size: 10px;
+    font-size: 0.8125rem;
   }
   .project-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1271,17 +1274,17 @@ main,
     height: 150px;
   }
   .project-card h3 {
-    font-size: 13px;
+    font-size: 1rem;
   }
   .project-card p {
-    font-size: 11px;
+    font-size: 0.875rem;
   }
   .project-actions {
     flex-wrap: wrap;
     gap: 10px;
   }
   .project-actions button {
-    font-size: 10px;
+    font-size: 0.8125rem;
   }
   .about {
     grid-template-columns: 1fr;
@@ -1297,10 +1300,10 @@ main,
     object-position: 50% 52%;
   }
   .about h2 {
-    font-size: 27px;
+    font-size: 1.8125rem;
   }
   .about-copy > p {
-    font-size: 13px;
+    font-size: 1rem;
   }
   .about-values {
     grid-column: auto;
@@ -1317,10 +1320,10 @@ main,
     top: 0;
   }
   .about-values h3 {
-    font-size: 12px;
+    font-size: 0.9375rem;
   }
   .about-values p {
-    font-size: 11px;
+    font-size: 0.875rem;
   }
   .skills-grid {
     grid-template-columns: repeat(3, 1fr);
@@ -1336,16 +1339,16 @@ main,
     padding: 27px;
   }
   .contact h2 {
-    font-size: 31px;
+    font-size: 2.0625rem;
   }
   .contact p {
-    font-size: 12px;
+    font-size: 0.9375rem;
   }
   .contact-links {
     min-width: 0;
   }
   .contact-links strong {
-    font-size: 11px;
+    font-size: 0.875rem;
     overflow-wrap: anywhere;
   }
   .contact-links > a {
@@ -1375,7 +1378,49 @@ main,
     padding: 12px 21px 25px;
   }
   .dialog-content h2 {
-    font-size: 25px;
+    font-size: 1.6875rem;
+  }
+}
+@media (min-width: 761px) and (max-width: 1000px) {
+  .navbar {
+    gap: 14px;
+  }
+  .nav-links {
+    gap: 16px;
+  }
+  .cv-button {
+    padding-inline: 12px;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 480px) {
+  .navbar {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    height: auto;
+    padding-block: 16px;
+    gap: 10px;
+  }
+  .logo {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .header-preferences {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+  .menu-toggle {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .cv-button {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: end;
+  }
+  .nav-links {
+    top: 100%;
   }
 }
 @media (max-width: 380px) {
@@ -1400,7 +1445,7 @@ main,
   .cv-button {
     display: block;
     padding-inline: 6px;
-    font-size: 9px;
+    font-size: 0.75rem;
     text-align: center;
     white-space: normal;
   }
@@ -1414,13 +1459,13 @@ main,
     padding-inline: 16px;
   }
   .hero h1 {
-    font-size: 37px;
+    font-size: 2.5rem;
   }
   .btn-primary,
   .btn-secondary {
     padding: 11px 13px;
     gap: 12px;
-    font-size: 11px;
+    font-size: 0.875rem;
   }
   .hero-visual {
     width: 92%;
@@ -1449,7 +1494,7 @@ main,
   display: block;
   max-width: 470px;
   margin-top: 16px;
-  font-size: clamp(24px, 2.6vw, 34px);
+  font-size: clamp(1.625rem, 2.8vw, 2.3125rem);
   letter-spacing: -1px;
   line-height: 1.25;
 }
@@ -1472,7 +1517,7 @@ main,
   color: white;
   border-radius: 20px;
   padding: 4px 10px;
-  font-size: 10px;
+  font-size: 0.8125rem;
 }
 .project-video {
   margin: 12px 12px 0;
@@ -1485,7 +1530,7 @@ main,
 }
 .project-video figcaption {
   color: var(--muted);
-  font-size: 10px;
+  font-size: 0.8125rem;
   margin: 7px 3px 0;
 }
 .project-video figcaption a {
@@ -1493,7 +1538,7 @@ main,
 }
 .dialog-content .project-run-note {
   margin-top: 12px;
-  font-size: 11px;
+  font-size: 0.875rem;
 }
 @media (min-width: 1101px) {
   .project-visual {
@@ -1503,17 +1548,17 @@ main,
     padding: 17px;
   }
   .project-card h3 {
-    font-size: 15px;
+    font-size: 1.125rem;
   }
   .project-card p {
-    font-size: 12px;
+    font-size: 0.9375rem;
   }
   .project-label,
   .project-tags span {
-    font-size: 9px;
+    font-size: 0.75rem;
   }
   .project-actions button,
   .project-actions a {
-    font-size: 11px;
+    font-size: 0.875rem;
   }
 }
